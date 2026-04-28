@@ -1,0 +1,28 @@
+label{
+    background-color: #5a6fa8;
+    color: white;
+    padding: 5px 10px;
+    display: inline-block;
+    width: 80px;
+ 
+}
+.form-field{
+    background-color: #7a8fc8;
+    border: none;
+    color: white;
+    padding: 5px;
+    width: 250px;
+}
+
+#btn{
+    background-color: #5a6fa8;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    float: right;
+}
+
+fieldset{
+   width: 400px;
+}
+
